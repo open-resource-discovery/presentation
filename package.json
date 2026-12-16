@@ -21,14 +21,14 @@
     "check:diagrams": "node scripts/sync-diagrams.mjs --check"
   },
   "devDependencies": {
-    "@slidev/cli": "^52.16.0",
-    "@slidev/theme-default": "^0.25.0",
-    "playwright": "^1.61.1"
+    "@slidev/cli": "53.5.0",
+    "@slidev/theme-default": "0.25.0",
+    "playwright": "1.66.0"
   },
   "engines": {
     "node": ">=26"
   },
-  "packageManager": "npm@11.20.0",
+  "packageManager": "npm@11.21.3",
   "devEngines": {
     "packageManager": {
       "name": "npm",
@@ -42,13 +42,11 @@
   },
   "overrides": {
     "@slidev/cli": {
-      "image-size": "2.0.3"
+      "image-size": "2.3.0"
     },
-    "monaco-editor": {
-      "dompurify": "3.4.17"
-    },
+    "dompurify": "3.5.1",
     "mermaid": {
-      "katex": "0.18.2"
+      "katex": "0.19.1"
     }
   }
 }
