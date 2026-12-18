@@ -232,9 +232,9 @@ routeAlias: information-model
 <!--
 Resources describe what a system exposes or requires. Taxonomy and access context make those descriptions easier to understand, group, and consume.
 
-Capabilities also provide an extensibility mechanism. A Provider can publish custom capability types and link a machine-readable capability definition when more detail is needed. ORD standardizes Agent Skills, Agent Plugins, and Workflows as examples.
+Capabilities also provide an extensibility mechanism. A Provider can publish custom capability types and link a machine-readable capability definition when more detail is needed. ORD standardizes Agent Skills, Agent Plugins, Workflows, and Ontologies as examples.
 
-The capability type is identified by a Specification ID, or by customType when type is custom. ORD standardizes agent-skill, agent-plugin, and workflow types, including their recommended definition formats and dependency semantics.
+The capability type is identified by a Specification ID, or by customType when type is custom. ORD standardizes agent-skill, agent-plugin, workflow, and ontology types, including their recommended definition formats and dependency semantics.
 
 Beta status is collected here so it does not distract from the diagrams that follow. Data Products, Agents, Perspectives, and ORD Overlays retain their specified beta status.
 Workflow capabilities can link Arazzo definitions through the standardized arazzo-v1 definition type.
@@ -637,6 +637,52 @@ Sources: ../ord-public/docs/spec-v1/concepts/data-product.md and
 -->
 
 ---
+routeAlias: ontologies
+---
+<div class="slide-shell light-slide deep-slide">
+<DeckLogo section="Ontologies"></DeckLogo>
+<DeepDiveNav spec-href="https://open-resource-discovery.org/spec-v1/concepts/ontologies"></DeepDiveNav>
+<header class="slide-header wide-header">
+<div class="topic-heading">
+<h1>Ontologies</h1>
+<h2>Publish shared meaning next to the contracts that use it</h2>
+</div>
+<p class="slide-subtitle">An ontology Capability carries the machine-readable model; Entity Types give its key concepts stable ORD IDs.</p>
+</header>
+<OntologyDiagram></OntologyDiagram>
+</div>
+
+<!--
+An ontology is a formal, machine-readable model of shared meaning: the concepts in a
+domain, how they relate, and the rules that govern them, independently of a protocol
+or wire format. ORD publishes it as a Capability with type "ontology". The Capability
+is the catalog entry with its own ORD ID, lifecycle, and ownership; its definitions
+(at least one SHOULD be provided) carry the ontology itself.
+
+Definition types: rdf-v1.1, rdfs-v1.1, owl-v2, shacl-v1.0, linkml, ossie-ontology,
+and sap-csn-interop-effective-v1, or another Specification ID. The mediaType
+identifies the serialization, so the same owl-v2 ontology can be published as
+JSON-LD and Turtle. An OWL ontology and complementary SHACL shapes MAY be published
+as separate definitions of the same Capability.
+
+Not every ontology class needs an Entity Type. Publishers SHOULD create Entity Types
+for concepts that other resources need to discover or reference independently, and
+the ontology Capability SHOULD list them in relatedEntityTypes. relatedEntityTypes
+does not establish semantic equivalence with an ontology class; ORD provides no
+standard mapping from an Entity Type ORD ID to an ontology IRI.
+
+Shared Entity Type references describe a connection, not a requirement. An Agent or
+skill that needs the ontology at runtime declares an Integration Dependency with the
+ontology's ORD ID in an aspect's capabilities list. An ontology import alone SHOULD NOT
+be modeled as a runtime Integration Dependency. Ontologies complement API and Event
+definitions, which remain authoritative for operations, payloads, and protocol behavior.
+
+The diagram is the specification's Workforce Assistant walkthrough.
+Sources: ../ord-public/docs/spec-v1/concepts/ontologies.md and
+../ord-public/static/img/ontology-publication.svg (specification 1.18.0).
+-->
+
+---
 routeAlias: ai-discovery
 ---
 <div class="slide-shell light-slide deep-slide">
@@ -684,6 +730,8 @@ An Agent is a conceptual resource describing autonomous task execution. It can e
 The diagram is a resource model: one box per concept, with multiplicity shown by 1 or 0..n rather than stacked copies. Every Agent belongs to one Package; Products, Groups, Entity Types, successor Agents, interaction APIs, and Integration Dependencies are optional relationships. Product assignments can also be inherited from the Package.
 
 Agent.integrationDependencies references Integration Dependency resources. Their aspects support apiResources, eventResources, capabilities, and systemTypes. Capability references can point to Agent Skills, Agent Plugins, Workflows, or custom Capability types. Multiple mandatory aspects combine with AND; alternatives within an aspect combine with OR. Arrows show metadata references, not runtime calls.
+
+Agent.definitions (beta) can link machine-readable information describing the Agent itself, independently of its exposed API protocols. Each definition type is a Specification ID; A2A Agent Cards remain definitions of the exposed API Resource.
 
 The next slide covers the agent-skill and agent-plugin types, agent-skill-zip and agent-plugin-zip definitions, Capability.integrationDependencies, and plugin subset selection through skillName. A plugin bundles skills and assets. ORD treats skill and plugin archives as opaque, format-neutral artifacts and does not prescribe their internal layout or format version.
 
@@ -772,9 +820,16 @@ routeAlias: ord-overlays
 
 <!--
 ORD Overlays (ord:overlay:v1) and OpenAPI Overlays (oas-overlay-v1) are complementary.
-API Resources can publish oas-overlay-v1 definitions, for example for the rest,
-odata-v2, and odata-v4 protocols, and ORD Overlays can target them. The sap:core:v1
-policy level requires SAP publishers to use ord:overlay:v1 for published overlays.
+New overlay publications SHOULD use standalone Overlay Resources that reference the
+patch file through definitions. Each Overlay Resource selects exactly one input
+resource definition through targets, including its type, media type, and explicit
+visibility. Attaching ord:overlay:v1 or oas-overlay-v1 files as API or Event resource
+definitions is deprecated; existing attached definitions remain valid and supported.
+The standalone Overlay Resource is alpha; the ORD Overlay document format is beta.
+The sap:core:v1 policy level requires SAP publishers to use ord:overlay:v1 for
+published overlays.
+
+Sources: ../ord-public/spec/v1/Document.schema.yaml#Overlay and CHANGELOG.md 1.17.2.
 -->
 
 ---

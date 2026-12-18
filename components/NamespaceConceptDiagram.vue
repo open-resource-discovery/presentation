@@ -20,7 +20,7 @@
 
     <figcaption>
       <span>Namespaces express ownership and collision-free identity. Groups support flexible categorization.</span>
-      <span>Products and Vendors use the vendor namespace alone: <code>foo:product:Orders:</code>. Replace <code>foo</code> with your registered vendor namespace.</span>
+      <span>Products use the vendor namespace alone: <code>foo:product:Orders:</code>. Vendors use it too, or an authority namespace when an authority registers them. Replace <code>foo</code> with your registered vendor namespace.</span>
     </figcaption>
   </figure>
 </template>

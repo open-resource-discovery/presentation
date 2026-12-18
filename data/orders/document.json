@@ -1,5 +1,5 @@
 {
-  "openResourceDiscovery": "1.17",
+  "openResourceDiscovery": "1.18",
   "perspective": "system-type",
   "baseUrl": "https://orders.example.com",
   "describedSystemType": { "systemNamespace": "foo.orders" },

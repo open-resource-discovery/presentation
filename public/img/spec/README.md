@@ -9,6 +9,7 @@ The System Landscape and Integration Dependency diagrams were originally importe
 | `system-landscape.drawio.svg` | `static/img/system-landscape/system.drawio.svg` | `landscape-model` |
 | `integration-dependency.drawio.svg` | `static/img/integration-dependency.drawio.svg` | `integration-dependencies` |
 | `ord-ai-agent.drawio.svg` | `static/img/ord-ai-agent.drawio.svg` | `agent-model` |
+| `ontology-publication.svg` | `static/img/ontology-publication.svg` | `ontologies` |
 
 Preserve the embedded Draw.io source and vector connectors when refreshing these files. The surrounding Vue components handle slide sizing, accessible descriptions, captions, and explanatory text.
 
