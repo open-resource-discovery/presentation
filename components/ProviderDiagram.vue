@@ -2,14 +2,12 @@
 import { useId } from "vue";
 
 const diagramId = useId();
-const titleId = `${diagramId}-provider-title`;
 const descriptionId = `${diagramId}-provider-desc`;
 </script>
 
 <template>
   <figure class="provider-diagram" aria-label="ORD provider overview">
-    <svg viewBox="0 0 700 570" role="img" :aria-labelledby="`${titleId} ${descriptionId}`">
-      <title :id="titleId">ORD provider overview</title>
+    <svg viewBox="0 0 700 570" role="img" aria-label="ORD provider overview" :aria-describedby="descriptionId">
       <desc :id="descriptionId">
         An application or service exposes ORD resources and capabilities, including Agent Skills, Agent Plugins, and
         Workflows, through provided interfaces and states integration dependencies

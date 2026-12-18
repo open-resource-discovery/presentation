@@ -1,7 +1,6 @@
 <template>
   <figure class="push-preview" aria-label="Proposed transactional ORD push transport sequence">
-    <svg viewBox="0 0 1120 400" role="img" aria-labelledby="push-title push-desc">
-      <title id="push-title">Proposed transactional ORD push transport</title>
+    <svg viewBox="0 0 1120 400" role="img" aria-label="Proposed transactional ORD push transport" aria-describedby="push-desc">
       <desc id="push-desc">A provider opens a submission, stages ORD documents and resource definitions, commits, and polls while the aggregator validates and atomically publishes accepted units.</desc>
       <defs><marker id="push-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z"/></marker></defs>
 
