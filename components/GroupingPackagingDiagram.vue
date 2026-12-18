@@ -16,7 +16,7 @@
       <div><small>Group Type</small><strong>Business process</strong></div>
       <p>Publish both the group and its semantics so consumers can understand the assignment.</p>
     </div>
-    <figcaption><p><b>Tags</b> add keywords; <b>labels</b> add queryable key-value metadata. Resources inherit shared metadata from their Package.<br>ORD documents are transport containers. Namespaces govern identity; use groups for flexible taxonomy.</p></figcaption>
+    <figcaption><p><b>Tags</b> add keywords; <b>labels</b> add queryable key-value metadata. Resources inherit products and tags from their Package; labels apply only where published.<br>ORD documents are transport containers. Namespaces govern identity; use groups for flexible taxonomy.</p></figcaption>
   </figure>
 </template>
 

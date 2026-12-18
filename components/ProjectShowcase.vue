@@ -207,8 +207,8 @@ pre { margin: 0; background: transparent; padding: 0; white-space: pre-wrap; }
 .showcase-mcp .tools-crop img { width: calc(100% * 680 / 632); max-width: none; margin-left: calc(-100% * 24 / 632); }
 .showcase-mcp .detail-crops figcaption { grid-column: 1 / -1; margin: 0 -14px; }
 .tool-screen figcaption { padding: 8px 12px; color: var(--ord-muted); background: var(--ord-card-bg); font-size: 11px; line-height: 1.3; }
-.explorer-viewport { height: 370px; overflow: hidden; }
-.explorer-viewport img { width: 100%; height: 100%; object-fit: cover; object-position: bottom; }
+.explorer-viewport { height: 378px; overflow: hidden; }
+.explorer-viewport img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 85%; }
 .explorer-screen figcaption { display: flex; align-items: center; justify-content: space-between; }
 .explorer-screen a { color: var(--ord-brand); font-weight: 700; text-decoration: none; }
 .explorer-screen a:hover { text-decoration: underline; }

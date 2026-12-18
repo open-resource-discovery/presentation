@@ -7,8 +7,7 @@ const id = useId()
 
 <template>
   <figure class="ai-diagram" aria-label="AI and Agents: interaction contracts and external dependencies, including Agent Skills, Agent Plugins, and Workflows">
-    <svg :viewBox="graph.viewBox" role="img" :aria-labelledby="id + '-title ' + id + '-desc'">
-      <title :id="id + '-title'">Fulfillment Agent: interaction and external dependencies</title>
+    <svg :viewBox="graph.viewBox" role="img" aria-label="Fulfillment Agent: interaction and external dependencies" :aria-describedby="id + '-desc'">
       <desc :id="id + '-desc'">{{ graph.description }}</desc>
       <defs>
         <marker v-for="type in ['dependency', 'interaction']" :key="type" :id="id + '-' + type" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path :class="type + '-head'" d="M0 0L10 5L0 10Z" /></marker>

@@ -13,7 +13,7 @@
       <div class="definition-stack">
         <div><small>Base definition</small><code>openapi-v3</code></div>
         <b>+</b>
-        <div class="overlay"><small>Overlay definition entry</small><code>type: ord:overlay:v1<br>purpose: ord:ai-enrichment</code></div>
+        <div class="overlay"><small>Overlay Resource</small><code>targets: Orders API · openapi-v3<br>definitions: ord:overlay:v1<br>purpose: ord:ai-enrichment</code></div>
       </div>
       <div class="outcome"><b>Helps an AI consumer use</b><span>Add operation-level descriptions, semantics, and hints without editing the source.</span></div>
     </section>

@@ -9,8 +9,7 @@ const semanticsMarker = id + '-semantics'
 
 <template>
   <figure class="data-product-diagram" aria-label="Data Product relationships for inputs, outputs, and business semantics">
-    <svg viewBox="0 0 1136 474" role="img" aria-labelledby="data-product-title data-product-desc">
-      <title id="data-product-title">Data Product relationships</title>
+    <svg viewBox="0 0 1136 474" role="img" aria-label="Data Product relationships" aria-describedby="data-product-desc">
       <desc id="data-product-desc">A Data Product references an Integration Dependency as its input port. The dependency references source API or Event Resources. The Data Product references API or Event Resources as output ports and Entity Types for business meaning. ORD describes these relationships while the referenced interfaces deliver the data.</desc>
       <defs>
         <marker :id="lineageMarker" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path class="lineage-head" d="M0 0L10 5L0 10Z" /></marker>

@@ -1,7 +1,6 @@
 <template>
   <figure class="pull-sequence" aria-label="ORD pull transport sequence diagram">
-    <svg viewBox="0 0 1120 470" role="img" aria-labelledby="pull-title pull-desc">
-      <title id="pull-title">ORD pull transport sequence</title>
+    <svg viewBox="0 0 1120 470" role="img" aria-label="ORD pull transport sequence" aria-describedby="pull-desc">
       <desc id="pull-desc">A provider registers with service discovery. An aggregator discovers known system instances, then requests the configuration per instance, each ORD document, and each linked resource definition using advertised access strategies.</desc>
       <defs>
         <marker id="pull-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" /></marker>

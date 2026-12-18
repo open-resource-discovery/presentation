@@ -14,6 +14,7 @@ const assets = [
   { source: "static/img/system-landscape/system.drawio.svg", destination: "public/img/spec/system-landscape.drawio.svg" },
   { source: "static/img/integration-dependency.drawio.svg", destination: "public/img/spec/integration-dependency.drawio.svg" },
   { source: "static/img/ord-ai-agent.drawio.svg", destination: "public/img/spec/ord-ai-agent.drawio.svg" },
+  { source: "static/img/ontology-publication.svg", destination: "public/img/spec/ontology-publication.svg" },
 ];
 const specRoot = override
   ? path.resolve(root, override.slice("--spec-root=".length))

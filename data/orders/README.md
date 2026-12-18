@@ -4,15 +4,15 @@ These fictional endpoints describe one Orders API and its Order Entity Type. The
 walkthrough uses short excerpts; **Full JSON** downloads the complete fixtures.
 The Configuration and ORD document are validated against the source schemas in
 `ord-spec/spec/v1/` (also commonly checked out as `ord-public/`) at release
-**1.17.0**. The document's spec version field is `"1.17"`; patch versions are omitted.
+**1.18.0**. The document's spec version field is `"1.18"`; patch versions are omitted.
 
 - Replace the placeholder vendor namespace `foo` with your registered namespace.
-  Products and Vendors use it alone: `foo:product:Orders:` and
-  `foo:vendor:Example:`. Their version fragments are empty.
+  Products and namespace-aligned Vendors use it alone: `foo:product:Orders:`
+  and `foo:vendor:Example:`. Their version fragments are empty.
 - Resource and Package IDs use the system namespace `foo.orders` and a major
   version. Every reference resolves to an entry in the complete document.
 - The full fixtures use the `system-type` perspective, which has beta status
-  in ORD 1.17. They contain no tenant-specific metadata.
+  in ORD 1.18. They contain no tenant-specific metadata.
 - Metadata links resolve against `https://orders.example.com`; the API's OpenAPI
   server is `https://orders.example.com/api/v1`. These URLs are illustrative.
   The slide's document and definition links advance the bundled walkthrough.
