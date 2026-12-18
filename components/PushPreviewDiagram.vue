@@ -10,7 +10,7 @@
       <g class="lifelines"><path d="M165 65V382M560 65V382M955 65V382"/></g>
 
       <g class="message"><text x="360" y="99">1 · POST /v1/submissions</text><path d="M165 109H560" marker-end="url(#push-arrow)"/><path class="response" d="M560 128H165" marker-end="url(#push-arrow)"/></g>
-      <g class="staging"><rect x="105" y="148" width="570" height="112" rx="8"/><path d="M105 148H250L235 171H105Z"/><text x="118" y="165">isolated staging area</text></g>
+      <g class="staging"><rect x="105" y="148" width="570" height="112" rx="8"/><path d="M105 148H272L257 171H105Z"/><text x="118" y="165">isolated staging area</text></g>
       <g class="message"><text x="360" y="196">2 · PUT documents + definitions</text><path d="M165 206H560" marker-end="url(#push-arrow)"/></g>
       <g class="message"><text x="360" y="239">3 · POST /…/{id}/commit</text><path d="M165 249H560" marker-end="url(#push-arrow)"/></g>
       <g class="validation"><rect x="492" y="276" width="136" height="55" rx="7"/><text x="560" y="299">async validation</text><text x="560" y="317">+ authorization</text></g>
@@ -38,7 +38,7 @@ svg { width: 100%; max-height: 410px; font-family: var(--ord-font); }
 .message path.response { stroke: var(--ord-faint); stroke-dasharray: 5 5; }
 marker path { fill: var(--ord-brand); }
 .staging rect { fill: rgba(30,143,149,.035); stroke: var(--ord-teal-line); stroke-width: 1.2; }
-.staging path { fill: var(--ord-teal-soft); stroke: var(--ord-teal-line); }
+.staging path { fill: var(--ord-teal-soft-solid); stroke: var(--ord-teal-line); }
 .staging text { fill: var(--ord-brand); font-size: 10px; font-weight: 750; text-transform: uppercase; }
 .validation rect { fill: var(--ord-aggregator-soft); stroke: var(--ord-aggregator); }
 .validation text { fill: var(--ord-muted); font-size: 11px; text-anchor: middle; }

@@ -23,7 +23,7 @@ const dependencyMarker = `${diagramId}-dependency`
       <text class="dependency-label" x="800" y="40" text-anchor="middle"><tspan x="800">create</tspan><tspan x="800" dy="19">shipment</tspan></text>
 
       <path class="relation" d="M592 126V304" :marker-end="`url(#${relationMarker})`" />
-      <path class="relation" d="M328 246L440 340" :marker-end="`url(#${relationMarker})`" />
+      <path class="relation" d="M176 276V359H440" :marker-end="`url(#${relationMarker})`" />
       <path class="relation" d="M856 384H744" :marker-end="`url(#${relationMarker})`" />
       <path class="relation" d="M1008 126V170" :marker-end="`url(#${relationMarker})`" />
       <text class="relation-label" x="606" y="236">works with</text>
