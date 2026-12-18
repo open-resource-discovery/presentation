@@ -12,7 +12,7 @@
       <g class="lifelines"><path d="M165 68V458M560 68V458M955 68V458"/></g>
 
       <g class="message"><text x="760" y="96">Register system instance</text><path d="M560 106H955" marker-end="url(#pull-arrow)"/></g>
-      <g class="message"><text x="560" y="139">1 · Discover system instances</text><path d="M165 149H955" marker-end="url(#pull-arrow)"/><path class="response" d="M955 167H165" marker-end="url(#pull-arrow)"/></g>
+      <g class="message"><text x="362" y="139">1 · Discover system instances</text><path d="M165 149H955" marker-end="url(#pull-arrow)"/><path class="response" d="M955 167H165" marker-end="url(#pull-arrow)"/></g>
 
       <g class="loop"><rect x="95" y="185" width="580" height="258" rx="8"/><path d="M95 185H285L269 209H95Z"/><text x="108" y="202">per system instance</text></g>
       <g class="message"><text x="365" y="229">2 · GET well-known configuration</text><path d="M165 239H560" marker-end="url(#pull-arrow)"/><path class="response" d="M560 257H165" marker-end="url(#pull-arrow)"/></g>
@@ -39,7 +39,7 @@ svg { width: 100%; max-height: 440px; font-family: var(--ord-font); }
 .message path.response { stroke: var(--ord-faint); stroke-dasharray: 5 5; }
 marker path { fill: var(--ord-brand); }
 .loop rect { fill: rgba(30,143,149,.035); stroke: var(--ord-teal-line); stroke-width: 1.2; }
-.loop path { fill: var(--ord-teal-soft); stroke: var(--ord-teal-line); }
+.loop path { fill: var(--ord-teal-soft-solid); stroke: var(--ord-teal-line); }
 .loop text { fill: var(--ord-brand); font-size: 12px; font-weight: 700; text-transform: uppercase; }
 .loop.inner rect { stroke: var(--ord-border); }
 .loop.inner path { fill: var(--ord-panel-soft); stroke: var(--ord-border); }
