@@ -23,7 +23,7 @@
   "devDependencies": {
     "@slidev/cli": "53.5.0",
     "@slidev/theme-default": "0.25.0",
-    "playwright": "1.66.0"
+    "playwright": "1.66.1"
   },
   "engines": {
     "node": ">=26"
